@@ -30,4 +30,5 @@ pip install -r requirements.txt
 ## Скринкаст
 
 Ссылка: https://disk.360.yandex.ru/client/disk/Python%20project?idApp=client&dialog=slider&idDialog=%2Fdisk%2FPython%20project%2F2026-12-11%2022-57-49.mkv
+
 На папку если не откроется верхняя: https://disk.360.yandex.ru/d/vrFk8BRYHUj11Q
